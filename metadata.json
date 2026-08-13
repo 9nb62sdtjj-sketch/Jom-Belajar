@@ -1,0 +1,6 @@
+{
+  "name": "Jom Belajar",
+  "description": "Year 1 Mathematics learning application with AI question generation, parent approval, and mastery analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
